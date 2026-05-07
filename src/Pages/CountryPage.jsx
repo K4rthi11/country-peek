@@ -1,6 +1,6 @@
 import { useParams, useNavigate } from 'react-router-dom'
 
-import useCountry from '../hooks/useCountry'
+import useCountry from '../Hooks/useCountries'
 
 import '../styles/App.css'
 

@@ -6,7 +6,8 @@ function useCountry(code) {
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    if (!code) return
+    if (!code) return 
+    
 
     const fetchCountry = async () => {
       try {

@@ -85,5 +85,6 @@
 
   .country-page__details {
     grid-template-columns: 1fr;
+    
   }
 }
